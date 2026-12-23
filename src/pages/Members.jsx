@@ -332,7 +332,7 @@ const Members = () => {
       name: "Due Date",
       selector: (row) => row.membership_end,
       sortable: true,
-      width: "10%",
+      width: "8%",
     },
     {
       name: "Action",
