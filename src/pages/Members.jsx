@@ -251,10 +251,10 @@ const Members = () => {
 
   const columns = [
     {
-      name: "#",
-      selector: (row, index) => (currentPage - 1) * perPage + index + 1,
+      name: "Member ID",
+      selector: (row) => row.member_id,
       sortable: true,
-      width: "5%",
+      width: "10%",
     },
     {
       name: "Member's Name",
@@ -266,7 +266,7 @@ const Members = () => {
         </>
       ),
       sortable: true,
-      width: "15%",
+      width: "12%",
     },
     {
       name: "Member's Contact",
