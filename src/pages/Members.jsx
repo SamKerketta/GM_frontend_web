@@ -252,7 +252,7 @@ const Members = () => {
   const columns = [
     {
       name: "Member ID",
-      selector: (row) => row.member_id,
+      selector: (row) => row.id,
       sortable: true,
       width: "10%",
     },
